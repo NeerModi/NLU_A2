@@ -1,0 +1,3 @@
+Total Documents: 4
+Total Tokens: 64126
+Vocabulary Size: 941

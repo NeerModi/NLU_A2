@@ -1,0 +1,24 @@
+
+WORD: research
+CBOW: [('phd', 0.8446474671363831), ('students', 0.8443179726600647), ('engineering', 0.8091404438018799), ('programs', 0.7505465745925903), ('faculty', 0.7344722151756287)]
+SkipGram: [('courses', 0.9103856086730957), ('postgraduate', 0.9101722836494446), ('innovation', 0.9098252058029175), ('students', 0.9094343781471252), ('phd', 0.9081532955169678)]
+
+WORD: student
+CBOW: [('life', 0.9969187378883362), ('iitj', 0.9965060949325562), ('highlight', 0.9958956837654114), ('institute', 0.9957032799720764), ('view', 0.9955449104309082)]
+SkipGram: [('life', 0.9896652698516846), ('iitj', 0.9820864200592041), ('discover', 0.9784892201423645), ('society', 0.9775646328926086), ('mar', 0.9750992655754089)]
+
+WORD: phd
+CBOW: [('research', 0.8446475267410278), ('iit', 0.8361049294471741), ('undergraduate', 0.8190020322799683), ('postgraduate', 0.7923412919044495), ('faculty', 0.7730236053466797)]
+SkipGram: [('students', 0.9332625865936279), ('iit', 0.917766273021698), ('undergraduate', 0.9103230834007263), ('research', 0.908153235912323), ('campus', 0.905567467212677)]
+
+WORD: exam
+CBOW: [('OOV', 0)]
+SkipGram: [('OOV', 0)]
+
+WORD: faculty
+CBOW: [('students', 0.7984723448753357), ('phd', 0.7730234265327454), ('postgraduate', 0.7636365294456482), ('engineering', 0.7635417580604553), ('science', 0.7593051195144653)]
+SkipGram: [('laboratories', 0.9058273434638977), ('academic', 0.8935715556144714), ('postgraduate', 0.8885766863822937), ('undergraduate', 0.8865368366241455), ('technology', 0.8829976916313171)]
+
+Analogy UG:BTech :: PG:?
+CBOW: ['Error']
+SkipGram: ['Error']
